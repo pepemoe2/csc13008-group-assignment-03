@@ -4,7 +4,7 @@
 Ứng dụng quản lý công việc (Todo List) được xây dựng với **Vanilla JavaScript** và **Tailwind CSS**.
 
 
-## 📁 Cấu trúc
+##  Cấu trúc
 
 ```
 todo-list/
