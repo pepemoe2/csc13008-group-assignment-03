@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi" class="h-full scroll-smooth">   
+    <head> 
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Todo App - Homepage</title>
+
+        <!-- Tailwind CDN-->
+        <script src="https://cdn.tailwindcss.com"></script>
+
+        <!--Optionally setup some base tailwind config-->
+        <script>
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        colors: {
+                            primary: '#4f46e5',   // indigo-600 (dark blue purple)
+                            secondary: '#6366f1',
+                        }
+                    }
+                }
+            }
+        </script>
+
+        <!-- Logo -->
+        <link rel="icon" type="image/png" href="img/image.png" sizes="32x32"/>
+        <link rel="icon" type="image/png" href="img/image.png" sizes="192x192"/>
+        
+        <style>
+            /* Smooth scroll behavior */
+            html {
+                scroll-behavior: smooth;
+            }
+        </style>
+    </head>
+    <!-- h-full flex flex-col-->
+    <body class="h-full flex flex-col bg-gradient-to-br from-indigo-900 via-blue-900 to-purple-800">
+        <!-- Navigation Bar -->
+        <nav class="sticky top-0 z-50 bg-white/10 backdrop-blur-md shadow-lg">
+            <div class="container mx-auto px-4 sm:px-6 py-3 sm:py-4">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center space-x-2">
+                        <span class="text-lg sm:text-xl md:text-2xl font-bold text-white">Todo App</span>
+                    </div>
+                    <div class="flex items-center space-x-2 sm:space-x-4">
+                        <a href="#hero" class="text-white text-xs sm:text-sm md:text-base font-semibold hover:text-yellow-300 transition-colors px-2 sm:px-4 py-2 rounded-lg hover:bg-white/20">
+                            Trang chủ
+                        </a>
+                        <a href="todo.html" class="text-white text-xs sm:text-sm md:text-base font-semibold hover:text-yellow-300 transition-colors px-2 sm:px-4 py-2 rounded-lg hover:bg-white/20">
+                            Todo List
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <!-- flex grow-->
+        <main id="hero" class="flex-grow flex items-center justify-center px-4 sm:px-6 py-8 sm:py-12">
+            <div class="bg-gradient-to-br from-indigo-500/20 to-purple-500/30 backdrop-blur-md rounded-xl sm:rounded-2xl p-6 sm:p-8 md:p-12 shadow-2xl max-w-xs sm:max-w-md w-full text-center">
+                <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4 sm:mb-6">
+                    Chào mừng đến với Todo App!
+                </h1>
+                <p class="text-sm sm:text-base text-white/90 mb-6 sm:mb-8">
+                    Quản lý công việc của bạn một cách dễ dàng và hiệu quả.
+                </p>
+                <a href="todo.html" class="inline-block bg-primary text-white font-semibold px-5 sm:px-6 py-2.5 sm:py-3 rounded-lg hover:bg-secondary hover:scale-105 transition-all duration-300 text-sm sm:text-base">
+                    Bắt đầu ngay! 🚀
+                </a>
+            </div>
+        </main>
+
+
+        <!-- Footer - Always at bottom -->
+         <!-- mt-auto -->
+        <footer class="bg-black/20 backdrop-blur-sm py-4 sm:py-6 mt-auto">
+            <div class="container mx-auto px-4 sm:px-6 text-center">
+                <p class="text-white text-xs sm:text-sm opacity-80">
+                    © HCMUS 2025 | GA03 - ToDo App
+                </p>
+            </div>
+        </footer>
+    </body>
+</html>
+
+<!-- 
+Layout Tip:
+Using "flex flex-col h-full" on the <body> and "flex-grow" on the <main> 
+ensures the footer always stays at the bottom of the page without needing 
+fixed heights. 
+The main section automatically expands to fill the remaining vertical space 
+between the navbar and the footer, keeping the layout balanced and scroll-free.
+-->
